@@ -492,7 +492,7 @@ class _AgentChatScreenState extends State<AgentChatScreen> {
             Text(
               msg.text,
               style: TextStyle(
-                color: msg.isUser ? Colors.white : Colors.white.withValues(alpha: 0.92),
+                color: msg.isUser ? Colors.white : Colors.white.withOpacity(0.92),
                 fontSize: 15,
                 height: 1.4,
               ),
